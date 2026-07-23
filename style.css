@@ -11,9 +11,9 @@ html {
 body {
     font-family: 'Open Sans', sans-serif;
     line-height: 1.7;
-    color: #2c3e50;
+    color: #E7C76A; /* Corrigido: Letras douradas */
     overflow-x: hidden;
-    background: #111111;
+    background: #000000; /* Corrigido: Fundo preto sólido */
 }
 
 .container {
@@ -27,12 +27,12 @@ body {
     position: fixed;
     top: 0;
     width: 100%;
-    background: rgba(255, 255, 255, 0.98);
+    background: #000000; /* Corrigido: Fundo preto sólido */
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     z-index: 1000;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    border-bottom: 1px solid #E7C76A; /* Corrigido: Borda dourada */
 }
 
 .navbar {
@@ -48,14 +48,14 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 2rem;
     font-weight: 700;
-    color: #050505;
+    color: #E7C76A;
     margin-bottom: 0.3rem;
     letter-spacing: -0.5px;
 }
 
 .nav-brand p {
     font-size: 0.95rem;
-    color: #8b9dc3;
+    color: #D4AF37; /* Corrigido: Dourado */
     font-weight: 300;
     letter-spacing: 0.5px;
     text-transform: uppercase;
@@ -69,7 +69,7 @@ body {
 
 .nav-menu a {
     text-decoration: none;
-    color: #2f2f2f;
+    color:#D4AF37;
     font-weight: 500;
     font-size: 0.95rem;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -79,7 +79,7 @@ body {
 }
 
 .nav-menu a:hover {
-    color: #bfc3c7;
+    color: #E7C76A; /* Corrigido: Dourado mais claro no hover */
     transform: translateY(-1px);
 }
 
@@ -90,7 +90,7 @@ body {
     height: 2px;
     bottom: 0;
     left: 50%;
-    background: linear-gradient(90deg, #bfc3c7, #f5f5f5);
+    background: #E7C76A; /* Corrigido: Dourado sólido */
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     transform: translateX(-50%);
 }
@@ -109,7 +109,7 @@ body {
 .hamburger span {
     width: 25px;
     height: 2px;
-    background: #2f2f2f;
+    background: #E7C76A; /* Corrigido: Dourado */
     margin: 3px 0;
     transition: 0.3s;
     border-radius: 2px;
@@ -120,7 +120,7 @@ body {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background: linear-gradient(135deg, #050505 0%, #2b2b2b 100%);
+    background: #000000; /* Corrigido: Fundo preto sólido */
     position: relative;
     padding-top: 120px;
     overflow: hidden;
@@ -153,7 +153,7 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 4rem;
     font-weight: 700;
-    color: #f2f2f2;
+    color: #E7C76A;
     margin-bottom: 2rem;
     line-height: 1.1;
     letter-spacing: -1px;
@@ -162,17 +162,16 @@ body {
 
 .hero-text p {
     font-size: 1.3rem;
-    color: rgba(255, 255, 255, 0.9);
+    color: #ffffff; /* Corrigido: Branco para leitura */
     margin-bottom: 3rem;
     line-height: 1.6;
     font-weight: 300;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
 }
 
 .cta-button {
     display: inline-block;
-    background: linear-gradient(135deg, #bfc3c7, #f5f5f5);
-    color: #050505;
+    background: #E7C76A; /* Corrigido: Dourado sólido */
+    color: #000000; /* Corrigido: Preto para contraste */
     padding: 1.2rem 2.5rem;
     text-decoration: none;
     border-radius: 50px;
@@ -217,7 +216,7 @@ body {
     left: -20px;
     right: -20px;
     bottom: -20px;
-    background: linear-gradient(45deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    background: rgba(231, 199, 106, 0.1); /* Corrigido: Dourado translúcido */
     border-radius: 20px;
     z-index: -1;
 }
@@ -246,7 +245,7 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 3rem;
     font-weight: 700;
-    color: #050505;
+    color: #E7C76A;
     margin-bottom: 1.5rem;
     letter-spacing: -0.5px;
     position: relative;
@@ -260,13 +259,13 @@ body {
     transform: translateX(-50%);
     width: 60px;
     height: 1px;
-    background: linear-gradient(90deg, transparent, #bfc3c7, transparent);
+    background: #E7C76A; /* Corrigido: Dourado sólido */
 }
 
 .divider {
     width: 100px;
     height: 4px;
-    background: linear-gradient(90deg, #bfc3c7, #f5f5f5);
+    background: #E7C76A; /* Corrigido: Dourado sólido */
     margin: 0 auto;
     border-radius: 2px;
     position: relative;
@@ -280,7 +279,7 @@ body {
     transform: translate(-50%, -50%);
     width: 8px;
     height: 8px;
-    background: #bfc3c7;
+    background: #D4AF37; /* Corrigido: Dourado */
     border-radius: 50%;
     box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
 }
@@ -288,7 +287,7 @@ body {
 /* Sobre Section - Elegante */
 .sobre {
     padding: 8rem 0;
-    background: #f2f2f2;
+    background:#000000; /* Corrigido: Fundo preto sólido */
     position: relative;
 }
 
@@ -299,7 +298,7 @@ body {
     left: 0;
     right: 0;
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.3), transparent);
+    background: #E7C76A; /* Corrigido: Dourado sólido */
 }
 
 .sobre-content {
@@ -311,7 +310,7 @@ body {
 
 .sobre-text p {
     font-size: 1.15rem;
-    color: #5a6c7d;
+    color: #ffffff; /* Corrigido: Branco para leitura */
     margin-bottom: 2rem;
     text-align: justify;
     line-height: 1.8;
@@ -329,8 +328,8 @@ body {
     text-align: center;
     padding: 2.5rem 2rem;
     border-radius: 15px;
-    background: linear-gradient(135deg, #1a1a1a, #f2f2f2);
-    border: 1px solid rgba(212, 175, 55, 0.1);
+    background: #111111; /* Corrigido: Preto suave */
+    border: 1px solid #E7C76A; /* Corrigido: Borda dourada */
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;
     overflow: hidden;
@@ -343,7 +342,7 @@ body {
     left: 0;
     right: 0;
     height: 3px;
-    background: linear-gradient(90deg, #bfc3c7, #f5f5f5);
+    background: #E7C76A; /* Corrigido: Dourado */
     transform: scaleX(0);
     transition: transform 0.4s ease;
 }
@@ -354,7 +353,7 @@ body {
 
 .qualificacao:hover {
     transform: translateY(-8px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 20px 40px rgba(231, 199, 106, 0.1);
 }
 
 .qualificacao img {
@@ -372,13 +371,13 @@ body {
 
 .qualificacao h3 {
     font-size: 1.3rem;
-    color: #050505;
+    color: #E7C76A;
     margin-bottom: 0.8rem;
     font-weight: 600;
 }
 
 .qualificacao p {
-    color: #8b9dc3;
+    color: #bdc3c7; /* Corrigido: Cinza claro */
     font-size: 0.95rem;
     font-weight: 400;
 }
@@ -394,7 +393,7 @@ body {
     left: 20px;
     right: -20px;
     bottom: -20px;
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(244, 228, 166, 0.05));
+    background: rgba(231, 199, 106, 0.05); /* Corrigido: Dourado translúcido */
     border-radius: 15px;
     z-index: -1;
 }
@@ -414,7 +413,7 @@ body {
 /* Áreas de Atuação - Premium */
 .areas {
     padding: 8rem 0;
-    background: linear-gradient(135deg, #1a1a1a 0%, #f2f2f2 100%);
+    background: #000000; /* Corrigido: Fundo preto sólido */
     position: relative;
 }
 
@@ -425,15 +424,15 @@ body {
 }
 
 .area-card {
-    background: #f2f2f2;
+    background:#111111; /* Corrigido: Preto suave */
     padding: 3rem 2.5rem;
     border-radius: 20px;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;
     overflow: hidden;
-    border: 1px solid rgba(212, 175, 55, 0.1);
+    border: 1px solid #E7C76A; /* Corrigido: Borda dourada */
 }
 
 .area-card::before {
@@ -443,7 +442,7 @@ body {
     left: 0;
     right: 0;
     height: 4px;
-    background: linear-gradient(90deg, #bfc3c7, #f5f5f5);
+    background: #E7C76A; /* Corrigido: Dourado sólido */
     transform: scaleX(0);
     transition: transform 0.4s ease;
 }
@@ -454,7 +453,7 @@ body {
 
 .area-card:hover {
     transform: translateY(-15px);
-    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 25px 50px rgba(231, 199, 106, 0.2);
 }
 
 .area-icon {
@@ -470,7 +469,7 @@ body {
     transform: translate(-50%, -50%);
     width: 120px;
     height: 120px;
-    background: radial-gradient(circle, rgba(212, 175, 55, 0.1), transparent);
+    background: radial-gradient(circle, rgba(231, 199, 106, 0.1), transparent);
     border-radius: 50%;
     z-index: -1;
 }
@@ -490,22 +489,21 @@ body {
 
 .area-card h3 {
     font-size: 1.4rem;
-    color: #050505;
+    color: #E7C76A;
     margin-bottom: 1.5rem;
     font-weight: 600;
     font-family: 'Playfair Display', serif;
 }
 
 .area-card p {
-    color: #5a6c7d;
-    line-height: 1.7;
+    color: #ffffff; /* Corrigido: Branco para leitura */
     font-weight: 300;
 }
 
 /* Experiência - Timeline Elegante */
 .experiencia {
     padding: 8rem 0;
-    background: #f2f2f2;
+    background:#000000; /* Corrigido: Fundo preto sólido */
     position: relative;
 }
 
@@ -522,7 +520,7 @@ body {
     top: 0;
     bottom: 0;
     width: 3px;
-    background: linear-gradient(180deg, #bfc3c7, #f5f5f5, #bfc3c7);
+    background: #E7C76A; /* Corrigido: Dourado sólido */
     transform: translateX(-50%);
     border-radius: 2px;
 }
@@ -542,10 +540,9 @@ body {
     transform: translate(-50%, -50%);
     width: 20px;
     height: 20px;
-    background: linear-gradient(135deg, #bfc3c7, #f5f5f5);
+    background: #E7C76A; /* Corrigido: Dourado sólido */
     border-radius: 50%;
-    border: 4px solid #f2f2f2;
-    box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.2);
+    border: 4px solid #000000;
     z-index: 2;
 }
 
@@ -558,25 +555,26 @@ body {
 }
 
 .timeline-date {
-    background: linear-gradient(135deg, #050505, #2f2f2f);
-    color: #f2f2f2;
+    background: #111111; /* Corrigido: Preto sólido */
+    color: #E7C76A;
     padding: 0.8rem 1.5rem;
     border-radius: 25px;
     font-weight: 600;
     font-size: 0.9rem;
     white-space: nowrap;
     margin: 0 2.5rem;
-    box-shadow: 0 8px 20px rgba(26, 37, 47, 0.3);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
     letter-spacing: 0.5px;
+    border: 1px solid #E7C76A; /* Corrigido: Borda dourada */
 }
 
 .timeline-content {
-    background: linear-gradient(135deg, #f2f2f2, #1a1a1a);
+    background: #111111; /* Corrigido: Preto sólido */
     padding: 2.5rem;
     border-radius: 15px;
     flex: 1;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    border: 1px solid rgba(212, 175, 55, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid #E7C76A; /* Corrigido: Borda dourada */
     position: relative;
     transition: transform 0.3s ease;
 }
@@ -586,7 +584,7 @@ body {
 }
 
 .timeline-content h3 {
-    color: #050505;
+    color: #E7C76A;
     margin-bottom: 1.2rem;
     font-size: 1.3rem;
     font-weight: 600;
@@ -594,7 +592,7 @@ body {
 }
 
 .timeline-content p {
-    color: #5a6c7d;
+    color: #ffffff; /* Corrigido: Branco para leitura */
     line-height: 1.7;
     font-weight: 300;
 }
@@ -602,7 +600,7 @@ body {
 /* Contato - Sofisticado */
 .contato {
     padding: 8rem 0;
-    background: linear-gradient(135deg, #1a1a1a 0%, #f2f2f2 100%);
+    background: #000000; /* Corrigido: Fundo preto sólido */
 }
 
 .contato-content {
@@ -619,10 +617,10 @@ body {
 
 .contato-item {
     padding: 2rem;
-    background: #f2f2f2;
+    background:#111111; /* Corrigido: Preto suave */
     border-radius: 15px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-    border-left: 4px solid #bfc3c7;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    border-left: 4px solid #E7C76A; /* Corrigido: Dourado sólido */
     transition: transform 0.3s ease;
 }
 
@@ -631,7 +629,7 @@ body {
 }
 
 .contato-item h3 {
-    color: #050505;
+    color: #E7C76A;
     margin-bottom: 1rem;
     font-size: 1.2rem;
     font-weight: 600;
@@ -639,17 +637,17 @@ body {
 }
 
 .contato-item p {
-    color: #5a6c7d;
+    color: #ffffff; /* Corrigido: Branco para leitura */
     line-height: 1.7;
     font-weight: 300;
 }
 
 .contato-form {
-    background: #f2f2f2;
+    background:#111111; /* Corrigido: Preto suave */
     padding: 3rem;
     border-radius: 20px;
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
-    border: 1px solid rgba(212, 175, 55, 0.1);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid #E7C76A; /* Corrigido: Borda dourada */
     position: relative;
 }
 
@@ -660,7 +658,7 @@ body {
     left: 0;
     right: 0;
     height: 4px;
-    background: linear-gradient(90deg, #bfc3c7, #f5f5f5);
+    background: #E7C76A; /* Corrigido: Dourado sólido */
     border-radius: 20px 20px 0 0;
 }
 
@@ -673,25 +671,26 @@ body {
 .form-group textarea {
     width: 100%;
     padding: 1.2rem 1.5rem;
-    border: 2px solid #e9ecef;
+    border: 2px solid #333333; /* Corrigido: Borda escura */
     border-radius: 10px;
     font-size: 1rem;
     transition: all 0.3s ease;
-    background: #111111;
+    background: #000000; /* Corrigido: Fundo preto */
+    color: #ffffff; /* Corrigido: Texto branco */
     font-family: 'Open Sans', sans-serif;
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: #bfc3c7;
-    background: #f2f2f2;
-    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+    border-color: #E7C76A;
+    background:#000000;
+    box-shadow: 0 0 0 3px rgba(231, 199, 106, 0.1);
 }
 
 .submit-button {
-    background: linear-gradient(135deg, #bfc3c7, #f5f5f5);
-    color: #050505;
+    background: #E7C76A; /* Corrigido: Dourado sólido */
+    color: #000000; /* Corrigido: Preto para contraste */
     padding: 1.2rem 2.5rem;
     border: none;
     border-radius: 50px;
@@ -728,8 +727,8 @@ body {
 
 /* Footer - Elegante */
 .footer {
-    background: linear-gradient(135deg, #050505, #2c3e50);
-    color: #f2f2f2;
+    background: #000000; /* Corrigido: Fundo preto sólido */
+    color: #E7C76A;
     padding: 4rem 0 2rem;
     position: relative;
 }
@@ -741,7 +740,7 @@ body {
     left: 0;
     right: 0;
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.5), transparent);
+    background: #E7C76A; /* Corrigido: Dourado sólido */
 }
 
 .footer-content {
@@ -755,7 +754,7 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 1.8rem;
     margin-bottom: 0.8rem;
-    color: #bfc3c7;
+    color: #E7C76A; /* Corrigido: Dourado */
 }
 
 .footer-info p {
@@ -783,12 +782,12 @@ body {
     height: 1px;
     bottom: -3px;
     left: 0;
-    background: #bfc3c7;
+    background: #E7C76A; /* Corrigido: Dourado sólido */
     transition: width 0.3s ease;
 }
 
 .footer-links a:hover {
-    color: #bfc3c7;
+    color: #E7C76A;
 }
 
 .footer-links a:hover::after {
@@ -798,7 +797,7 @@ body {
 .footer-bottom {
     text-align: center;
     padding-top: 2rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(231, 199, 106, 0.2);
     color: #95a5a6;
     font-weight: 300;
 }
@@ -814,14 +813,14 @@ body {
         left: -100%;
         top: 90px;
         flex-direction: column;
-        background: rgba(255, 255, 255, 0.98);
+        background: #000000; /* Corrigido: Fundo preto sólido */
         backdrop-filter: blur(20px);
         width: 100%;
         text-align: center;
         transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
         padding: 3rem 0;
-        border-top: 1px solid rgba(212, 175, 55, 0.2);
+        border-top: 1px solid #E7C76A; /* Corrigido: Borda dourada */
     }
 
     .nav-menu.active {
@@ -1037,7 +1036,7 @@ a:focus,
 button:focus,
 input:focus,
 textarea:focus {
-    outline: 2px solid #bfc3c7;
+    outline: 2px solid #E7C76A;
     outline-offset: 2px;
 }
 
@@ -1073,9 +1072,8 @@ textarea:focus {
     left: 0;
     right: 0;
     bottom: 0;
-    background-image: radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
-                      radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
-                      radial-gradient(circle at 40% 40%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+    background-image: radial-gradient(circle at 20% 80%, rgba(231, 199, 106, 0.05) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 20%, rgba(231, 199, 106, 0.05) 0%, transparent 50%),
+                      radial-gradient(circle at 40% 40%, rgba(231, 199, 106, 0.03) 0%, transparent 50%);
     pointer-events: none;
 }
-
